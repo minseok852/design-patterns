@@ -5,6 +5,9 @@
     <content url="file://$MODULE_DIR$">
       <sourceFolder url="file://$MODULE_DIR$/01-creational/01-factory-method" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/01-creational/02-abstract-factory" isTestSource="false" packagePrefix="abstractfactory" />
+      <sourceFolder url="file://$MODULE_DIR$/01-creational/03-builder" isTestSource="false" packagePrefix="builder" />
+      <sourceFolder url="file://$MODULE_DIR$/01-creational/04-prototype" isTestSource="false" packagePrefix="prototype" />
+      <sourceFolder url="file://$MODULE_DIR$/01-creational/05-singleton" isTestSource="false" packagePrefix="singleton" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
