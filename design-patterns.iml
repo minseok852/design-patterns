@@ -8,6 +8,9 @@
       <sourceFolder url="file://$MODULE_DIR$/01-creational/03-builder" isTestSource="false" packagePrefix="builder" />
       <sourceFolder url="file://$MODULE_DIR$/01-creational/04-prototype" isTestSource="false" packagePrefix="prototype" />
       <sourceFolder url="file://$MODULE_DIR$/01-creational/05-singleton" isTestSource="false" packagePrefix="singleton" />
+      <sourceFolder url="file://$MODULE_DIR$/02-structural/01-adapter" isTestSource="false" packagePrefix="adapter" />
+      <sourceFolder url="file://$MODULE_DIR$/02-structural/02-bridge" isTestSource="false" packagePrefix="bridge" />
+      <sourceFolder url="file://$MODULE_DIR$/02-structural/03-composite" isTestSource="false" packagePrefix="composite" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
