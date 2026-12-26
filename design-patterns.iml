@@ -11,6 +11,10 @@
       <sourceFolder url="file://$MODULE_DIR$/02-structural/01-adapter" isTestSource="false" packagePrefix="adapter" />
       <sourceFolder url="file://$MODULE_DIR$/02-structural/02-bridge" isTestSource="false" packagePrefix="bridge" />
       <sourceFolder url="file://$MODULE_DIR$/02-structural/03-composite" isTestSource="false" packagePrefix="composite" />
+      <sourceFolder url="file://$MODULE_DIR$/02-structural/04-decorator" isTestSource="false" packagePrefix="decorator" />
+      <sourceFolder url="file://$MODULE_DIR$/02-structural/05-facade" isTestSource="false" packagePrefix="facade" />
+      <sourceFolder url="file://$MODULE_DIR$/02-structural/06-flyweight" isTestSource="false" packagePrefix="flyweight" />
+      <sourceFolder url="file://$MODULE_DIR$/02-structural/07-proxy" isTestSource="false" packagePrefix="proxy" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
